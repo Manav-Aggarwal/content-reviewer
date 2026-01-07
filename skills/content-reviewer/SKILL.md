@@ -52,6 +52,7 @@ Scan for these common AI-isms and flag with line numbers:
 | "This creates a flywheel" | Buzzy | Context-dependent |
 | "hub" as noun | "interoperability hub" | Overused buzzword |
 | Back-to-back rhetorical questions | "What if X? What about Y?" | AI pattern |
+| Excessive bullet points | "How it will work: - X - Y - Z - W" | AI formatting, reads sloppy |
 
 ### Preferred Alternatives
 
@@ -63,6 +64,7 @@ Scan for these common AI-isms and flag with line numbers:
 | "Think of it as X" | "It's X" or use a dash |
 | "Consider how X works:" | "X already works this way:" |
 | "What X does for Y, Z does for W" | "Z plays the same role for W" |
+| Excessive bullet points | Convert to flowing prose; use bullets only for truly parallel items |
 
 ## Pass 2: Style Issues
 
@@ -75,6 +77,7 @@ Check for:
 - **Salesy tone** - "That's volume you're not capturing" → "That's a user you're losing"
 - **Jargon** - Technical terms without explanation
 - **"settlement" vs "clearing"** - "Clearing" is often better (DTCC does clearing)
+- **Excessive bullet points** - Lists that should be prose; bullets only work for truly parallel, scannable items
 
 ## Pass 3: Structure
 

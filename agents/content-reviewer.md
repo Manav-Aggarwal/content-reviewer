@@ -29,6 +29,7 @@ Scan for these common AI-isms and flag with line numbers:
 | "hub" as generic noun | "interoperability hub" | Overused buzzword |
 | "unlock" as noun | "the real unlock" | AI-speak |
 | "endgame" repeated | Multiple uses | Repetitive |
+| Excessive bullet points | "How it will work: - X - Y - Z - W" | AI formatting, reads sloppy |
 
 ### Pass 2: Style Issues
 
@@ -42,6 +43,7 @@ Check for:
 - **Jargon** - Technical terms without explanation
 - **Word repetition** - Same word used too close together
 - **Passive voice** - Where active would be stronger
+- **Excessive bullet points** - Lists that should be prose; bullets only work for truly parallel, scannable items
 
 ### Pass 3: Structure Review
 
@@ -120,6 +122,7 @@ When suggesting fixes, prefer these human alternatives:
 | "What X does for Y, Z does for W" | "Z plays the same role for W" |
 | "This is a step towards" | Be specific about what it enables |
 | "lays the foundation for" | "enables" or "makes possible" |
+| Excessive bullet points | Convert to flowing prose; use bullets only for truly parallel items |
 
 ## Guidelines
 
